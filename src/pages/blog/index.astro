@@ -1,0 +1,15 @@
+---
+import Layout from '../../Layout.astro';
+import { getCollection } from 'astro:content';
+const posts = (await getCollection('posts')).sort((a,b) => b.data.date.localeCompare(a.data.date));
+---
+<Layout title="Blog | Takumi Nishimura" description="研究活動で使用している自作ツールとその活用方法を紹介します．">
+  <div class="reading">
+    <h1>Blog</h1>
+    {posts.map(({id,data}) => <section class="entry">
+      <time>{data.date}</time>{data.updated && <small>更新 {data.updated}</small>}
+      <h2><a href={'/blog/'+id+'/'}>{data.title}</a></h2>
+      <p>{data.description}</p>
+    </section>)}
+  </div>
+</Layout>

@@ -1,0 +1,76 @@
+:root {
+  color-scheme: light;
+  --paper: #fff;
+  --ink: #141414;
+  --secondary-text: #555;
+  --rule: #ccc;
+  --code-fill: #f3f3f3;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --paper: #171819;
+    --ink: #eee;
+    --secondary-text: #bdbfc2;
+    --rule: #55585c;
+    --code-fill: #303235;
+  }
+}
+* { box-sizing:border-box }
+body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.8 Roboto,"Helvetica Neue",Arial,"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif; overflow-wrap:anywhere }
+header { position:sticky; top:0; background:var(--paper); z-index:5 }
+nav,main { max-width:900px; margin:auto; padding:0 24px }
+nav,#links { display:flex; align-items:center; gap:15px }
+nav { min-height:64px; padding-inline:48px; font-size:20px; font-weight:500 }
+a { color:inherit; text-underline-offset:.2em; text-decoration-thickness:1px }
+nav a,.entry a { text-decoration:none }
+a:hover { text-decoration:underline; color:var(--secondary-text) }
+button { display:none }
+h1,h2,h3 { font-weight:400; line-height:1.35; margin:0 0 24px }
+h1,section>h2:first-child { font-size:clamp(36px,5vw,48px) }
+section { scroll-margin-top:80px; margin-bottom:110px }
+#home { height:100svh; display:flex; align-items:center; justify-content:center; flex-direction:column; margin:0; opacity:.9; text-align:center }
+#home h1 { font-size:clamp(32px,7vw,60px); font-weight:300; letter-spacing:-.012em; margin:0 }
+#home p { color:var(--secondary-text); margin:8px 0 0; font-size:clamp(15px,2.3vw,20px); line-height:1.6; letter-spacing:.05em; text-wrap:balance }
+.photo { width:100%; height:50%; margin-top:8svh; background:linear-gradient(transparent 60%,var(--paper)),url(/cafe.jpg) center/cover }
+h3,#publication h2:not(:first-child) { font-size:24px; margin:26px 0 10px }
+#publication h3 { font-size:18px; font-weight:500 }
+ul { padding-left:1.6em }
+li { margin-bottom:12px }
+#contact p { margin:0 0 24px 32px }
+#contact { min-height:70svh }
+.reading { max-width:730px; margin:64px auto 120px; line-height:1.95 }
+.entry { margin:52px 0; }
+.entry h2 { font-size:23px; font-weight:500; line-height:1.6; margin:8px 0 }
+.entry p { color:var(--secondary-text); margin-top:8px }
+time,small { color:var(--secondary-text); font-size:14px; margin-right:20px }
+article h1 { font-size:clamp(25px,4vw,34px); margin:20px 0 12px; line-height:1.55; text-wrap:balance }
+article h1,article h2,article h3 { font-weight:600; line-break:strict }
+article h2 { font-size:1.5em; margin:2.6em 0 1em }
+article h3 { font-size:1.16em; margin-top:2em }
+article p { margin:1.4em 0 }
+article img,video { display:block; width:100%; height:auto; margin:2em auto }
+article pre { overflow:auto; padding:16px; font-size:14px; line-height:1.65 }
+code { font-family:Consolas,Menlo,monospace }
+:not(pre)>code { font-size:.9em; background:var(--code-fill); padding:.12em .28em }
+blockquote { border-left:3px solid var(--rule); margin:1.5em 0; padding-left:1.2em; color:var(--secondary-text) }
+table { border-collapse:collapse; font-size:.94em; width:100% }
+th,td { text-align:left; padding:10px; border-bottom:1px solid var(--rule); vertical-align:top }
+td:first-child { white-space:nowrap }
+footer { margin-top:60px }
+@media(max-width:599px) {
+  nav,main { padding-inline:20px }
+  nav { min-height:56px; justify-content:space-between }
+  button { display:block; border:0; background:var(--paper); font-size:22px; color:inherit; padding:8px }
+  #links { display:none; position:absolute; top:100%; right:12px; padding:12px 26px; background:var(--paper); box-shadow:0 3px 12px #0002; font-size:17px }
+  button[aria-expanded=true]+#links { display:grid }
+  #home { height:85svh }
+  #home p { max-width:310px }
+  #home p span:first-child { display:none }
+  .areas { display:block }
+  #home .photo { height:40%; margin-top:6svh }
+  .reading { margin-top:32px }
+  .entry h2 { font-size:20px }
+  #contact p { margin-left:0 }
+  ul { padding-left:1.2em }
+}

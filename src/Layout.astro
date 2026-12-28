@@ -1,0 +1,51 @@
+---
+import './site.css';
+import { getCollection } from 'astro:content';
+
+// Keep the published post payload compatible with the previous site.
+const posts = (await getCollection('posts')).sort((a,b) => b.data.date.localeCompare(a.data.date));
+const payload = JSON.stringify({
+  index: posts.map(({id, data}) => ({slug:id, title:data.title, date:data.date, summary:data.description})),
+  bodies: Object.fromEntries(posts.map(({id, body}) => [id, body])),
+}).replaceAll('<', '\\u003c');
+const { title, description, article = false } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const links = [['/#profile','profile'],['/#publication','publication'],['/#contact','contact'],['/blog/','blog']];
+---
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>{title}</title>
+  <meta name="description" content={description}/>
+  <link rel="canonical" href={canonical}/>
+  <link rel="icon" href="/favicon.ico"/>
+  <meta property="og:title" content={title}/>
+  <meta property="og:description" content={description}/>
+  <meta property="og:type" content={article ? 'article' : 'website'}/>
+  <meta property="og:url" content={canonical}/>
+  <meta property="og:image" content={new URL('/cafe.jpg',Astro.site)}/>
+</head>
+<body>
+<header>
+  <nav aria-label="メイン">
+    <a href="/" class="brand">nishi-folio</a>
+    <button aria-label="メニュー" aria-controls="links" aria-expanded="false">☰</button>
+    <div id="links">{links.map(([href,label]) => <a href={href}>{label}</a>)}</div>
+  </nav>
+</header>
+<main><slot/></main>
+<script>
+  const button = document.querySelector('nav button')!;
+  document.addEventListener('click', event => {
+    const open = button.contains(event.target as Node) && button.getAttribute('aria-expanded') === 'false';
+    button.setAttribute('aria-expanded', String(open));
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') button.setAttribute('aria-expanded','false');
+  });
+</script>
+<script is:inline set:html={'window.__PRERENDER__=' + payload}></script>
+</body>
+</html>

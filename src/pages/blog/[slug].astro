@@ -1,0 +1,20 @@
+---
+import Layout from '../../Layout.astro';
+import { getCollection, render } from 'astro:content';
+export async function getStaticPaths() {
+  const posts = await getCollection('posts');
+  return posts.map(post => ({params:{slug:post.id},props:{post}}));
+}
+const { post } = Astro.props;
+const { title, date, updated, description } = post.data;
+const { Content } = await render(post);
+---
+<Layout title={title+' | Takumi Nishimura'} description={description} article>
+  <article class="reading">
+    <a href="/blog/">Blog</a>
+    <h1>{title}</h1>
+    <time>{date}</time>{updated && <small>更新 {updated}</small>}
+    <Content/>
+    <footer><a href="/blog/">ブログ一覧へ</a></footer>
+  </article>
+</Layout>
