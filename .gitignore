@@ -21,3 +21,10 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+.astro/
+dist/
+
+# Generated legacy post endpoints
+/public/posts/*.md
+/public/posts/index.json
