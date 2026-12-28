@@ -2,6 +2,7 @@
 
 ### 2026
 
+- Hikari Yukawa, Giulia Barbareschi, **Takumi Nishimura**, Ryohei Tanada, Arisa Ema, Celia Spoden, Manaka Karino, Kazuaki Takeuchi, Hiroaki Kato, Kentaro Yoshifuji, Yamen Saraiji, Eren Doğuş Ateş, Charith Lasantha Fernando, Hirotaka Osawa, Kouta Minamizawa, Yoshihiro Tanaka. Collaborative fusion: multi-operator control of a robotic avatar for remote physical work – a field study involving operators with severe physical disabilities. Advanced Robotics, pp.1-16, 2026. DOI: [10.1080/01691864.2026.2776747](https://doi.org/10.1080/01691864.2026.2776747)
 - **西村匠生**, 湯川光, 田中由浩. 協調操作エージェントのための LLM とファジィシステムの階層型アーキテクチャの予備検証. ロボティクス・メカトロニクス講演会 2026 講演論文集 (ROBOMECH2026), 1A2-G12, 福岡, 2026.
 
 ### 2025
