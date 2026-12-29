@@ -1,0 +1,278 @@
+[
+  {
+    "year": "2026",
+    "authors": [
+      "Hikari Yukawa",
+      "Giulia Barbareschi",
+      "Takumi Nishimura",
+      "Ryohei Tanada",
+      "Arisa Ema",
+      "Celia Spoden",
+      "Manaka Karino",
+      "Kazuaki Takeuchi",
+      "Hiroaki Kato",
+      "Kentaro Yoshifuji",
+      "Yamen Saraiji",
+      "Eren Doğuş Ateş",
+      "Charith Lasantha Fernando",
+      "Hirotaka Osawa",
+      "Kouta Minamizawa",
+      "Yoshihiro Tanaka"
+    ],
+    "title": "Collaborative fusion: multi-operator control of a robotic avatar for remote physical work – a field study involving operators with severe physical disabilities",
+    "venue": "Advanced Robotics, pp.1-16",
+    "doi": "10.1080/01691864.2026.2776747"
+  },
+  {
+    "year": "2026",
+    "authors": [
+      "西村匠生",
+      "湯川光",
+      "田中由浩"
+    ],
+    "title": "協調操作エージェントのための LLM とファジィシステムの階層型アーキテクチャの予備検証",
+    "venue": "ロボティクス・メカトロニクス講演会 2026 講演論文集 (ROBOMECH2026), 福岡",
+    "doi": ""
+  },
+  {
+    "year": "2025",
+    "authors": [
+      "西村匠生",
+      "湯川光",
+      "田中由浩"
+    ],
+    "title": "個性を持った操作エージェント同士の協調による, 協調ポリシーの獲得",
+    "venue": "2025 年度人工知能学会全国大会 (第 39 回)",
+    "doi": "10.11517/pjsai.JSAI2025.0_3J1GS504"
+  },
+  {
+    "year": "2025",
+    "authors": [
+      "西村匠生",
+      "湯川光",
+      "田中由浩"
+    ],
+    "title": "LLM とファジィシステムによる言語推論を活用した階層的ロボットアーキテクチャ",
+    "venue": "第 43 回日本ロボット学会学術講演会 (RSJ2025)",
+    "doi": ""
+  },
+  {
+    "year": "2025",
+    "authors": [
+      "Tomoyuki Ota",
+      "Takumi Nishimura",
+      "Kazuaki Takeuchi",
+      "Ory Yoshifuji",
+      "Yuji Hatada",
+      "Yoshihiro Tanaka"
+    ],
+    "title": "Training of GUI-Based Avatar Robot Operation Through Sharing Operation with Expert",
+    "venue": "2025 34th IEEE International Conference on Robot and Human Interactive Communication (RO-MAN), pp.2353-2359",
+    "doi": "10.1109/RO-MAN63969.2025.11217834"
+  },
+  {
+    "year": "2025",
+    "authors": [
+      "太田智之",
+      "西村匠生",
+      "武内一晃",
+      "吉藤健太朗",
+      "畑田裕二",
+      "田中由浩"
+    ],
+    "title": "アバターロボットの操作学習に対する操作共有に関する基礎検討",
+    "venue": "日本機械学会ロボティクス・メカトロニクス講演会 2025 (ROBOMECH2025), 山形",
+    "doi": ""
+  },
+  {
+    "year": "2025",
+    "authors": [
+      "堀雄貴",
+      "丸山結翔",
+      "難波直樹",
+      "西村匠生",
+      "湯川光",
+      "南澤孝太",
+      "田中由浩"
+    ],
+    "title": "身体融合ロボットアバターにおける陶芸技能者モデルの実装に関する基礎研究",
+    "venue": "日本機械学会ロボティクス・メカトロニクス講演会 2025 (ROBOMECH2025), 山形",
+    "doi": ""
+  },
+  {
+    "year": "2025",
+    "authors": [
+      "丸山結翔",
+      "堀雄貴",
+      "難波直樹",
+      "西村匠生",
+      "湯川光",
+      "南澤孝太",
+      "田中由浩"
+    ],
+    "title": "身体融合ロボットアバターを用いた陶芸体験における技能の評価",
+    "venue": "第 43 回日本ロボット学会学術講演会 (RSJ2025)",
+    "doi": ""
+  },
+  {
+    "year": "2024",
+    "authors": [
+      "西村匠生",
+      "湯川光",
+      "田中由浩"
+    ],
+    "title": "テキストで特性を操作可能なカーソルエージェント構築の基礎検討",
+    "venue": "第 42 回日本ロボット学会学術講演会 (RSJ2024), 大阪",
+    "doi": ""
+  },
+  {
+    "year": "2024",
+    "authors": [
+      "Takumi Nishimura",
+      "Hikari Yukawa",
+      "Eren Dogus Ates",
+      "Yamen Saraiji",
+      "Charith Fernando",
+      "Yoshihiro Tanaka"
+    ],
+    "title": "Enhancing Sense of Agency in GUI-Based Teleoperation Through Robot Trajectory Generation Focused on Motor Imagery",
+    "venue": "2024 IEEE/SICE International Symposium on System Integration (SII), pp.1052-1057",
+    "doi": "10.1109/SII58957.2024.10417642"
+  },
+  {
+    "year": "2024",
+    "authors": [
+      "丸山結翔",
+      "堀雄貴",
+      "竹内光作",
+      "難波直樹",
+      "鈴木日向",
+      "西村匠生",
+      "湯川光",
+      "堀江新",
+      "南澤孝太",
+      "田中由浩"
+    ],
+    "title": "身体融合ロボットアバターを用いた遠隔陶芸体験",
+    "venue": "第 25 回計測自動制御学会システムインテグレーション部門講演会 (SI2024), 名古屋",
+    "doi": ""
+  },
+  {
+    "year": "2023",
+    "authors": [
+      "西村匠生",
+      "湯川光",
+      "南澤孝太",
+      "田中由浩"
+    ],
+    "title": "身体融合ロボットアバターにおけるスイッチング融合の検討",
+    "venue": "第 24 回計測自動制御学会システムインテグレーション部門講演会 (SI2023), 新潟",
+    "doi": ""
+  },
+  {
+    "year": "2022",
+    "authors": [
+      "Yoshihiro Tanaka",
+      "Takumi Katagiri",
+      "Hikari Yukawa",
+      "Takumi Nishimura",
+      "Ryohei Tanada",
+      "Itsuki Ogura",
+      "Takayoshi Hagiwara",
+      "Kouta Minamizawa"
+    ],
+    "title": "Sensorimotor Control Sharing With Vibrotactile Feedback for Body Integration Through Avatar Robot",
+    "venue": "IEEE Robotics and Automation Letters, Vol.7, No.4, pp.9509-9516",
+    "doi": "10.1109/LRA.2022.3191191"
+  },
+  {
+    "year": "2022",
+    "authors": [
+      "萩原隆義",
+      "湯川光",
+      "西村匠生",
+      "棚田亮平",
+      "田中由浩",
+      "南澤孝太"
+    ],
+    "title": "ロボットアバターを通じた身体融合に基づく身体的協調",
+    "venue": "日本バーチャルリアリティ学会論文誌, 27 巻 4 号, pp.435-446",
+    "doi": "10.18974/tvrsj.27.4_435"
+  },
+  {
+    "year": "2022",
+    "authors": [
+      "西村匠生",
+      "湯川光",
+      "萩原隆義",
+      "南澤孝太",
+      "田中由浩"
+    ],
+    "title": "身体融合ロボットアバターにおける触覚フィードバックを用いた運動共有の検討",
+    "venue": "ロボティクス・メカトロニクス講演会 2022 (ROBOMECH2022), 札幌",
+    "doi": ""
+  },
+  {
+    "year": "2021",
+    "authors": [
+      "Takayoshi Hagiwara",
+      "Takumi Katagiri",
+      "Hikari Yukawa",
+      "Itsuki Ogura",
+      "Ryohei Tanada",
+      "Takumi Nishimura",
+      "Yoshihiro Tanaka",
+      "Kouta Minamizawa"
+    ],
+    "title": "Collaborative Avatar Platform for Collective Human Expertise",
+    "venue": "SIGGRAPH Asia 2021 Emerging Technologies (SA '21), Article 2, pp.1-2",
+    "doi": "10.1145/3476122.3484841"
+  },
+  {
+    "year": "2021",
+    "authors": [
+      "棚田亮平",
+      "片桐拓海",
+      "小倉樹",
+      "西村匠生",
+      "湯川光",
+      "萩原隆義",
+      "南澤孝太",
+      "田中由浩"
+    ],
+    "title": "ロボットアバターを介した身体融合における感覚共有の効果",
+    "venue": "第 22 回計測自動制御学会システムインテグレーション部門講演会 (SI2021)",
+    "doi": ""
+  },
+  {
+    "year": "2021",
+    "authors": [
+      "小倉樹",
+      "片桐拓海",
+      "棚田亮平",
+      "西村匠生",
+      "湯川光",
+      "萩原隆義",
+      "南澤孝太",
+      "田中由浩"
+    ],
+    "title": "ロボットアバターを介した身体融合におけるミクロカメラの導入",
+    "venue": "第 22 回計測自動制御学会システムインテグレーション部門講演会 (SI2021)",
+    "doi": ""
+  },
+  {
+    "year": "2021",
+    "authors": [
+      "片桐拓海",
+      "小倉樹",
+      "棚田亮平",
+      "西村匠生",
+      "湯川光",
+      "南澤孝太",
+      "田中由浩"
+    ],
+    "title": "ロボットアバターを介した身体融合における役割分担に関する基礎検討",
+    "venue": "第 26 回日本バーチャルリアリティ学会大会論文集",
+    "doi": ""
+  }
+]

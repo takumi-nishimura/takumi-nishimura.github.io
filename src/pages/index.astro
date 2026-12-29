@@ -1,4 +1,7 @@
 ---
+import papers from '../data/papers.json';
+const years = [...new Set(papers.map(p => p.year))].sort().reverse();
+const owner = ['西村匠生','Takumi Nishimura'];
 import Layout from '../Layout.astro';
 import { Content } from '../data/publications.md';
 ---
@@ -15,6 +18,14 @@ import { Content } from '../data/publications.md';
   </section>
   <section id="publication">
     <h2>Publication</h2>
+    <h2>Journal / Conference Papers</h2>
+    {years.map(year => <Fragment>
+      <h3>{year}</h3>
+      <ul>{papers.filter(p => p.year === year).map(p => <li>
+        {p.authors.map((a,i) => <Fragment>{i > 0 && ', '}{owner.includes(a) ? <strong>{a}</strong> : a}</Fragment>)}. {p.title}. {p.venue}, {p.year}.
+        {p.doi && <Fragment> DOI: <a href={'https://doi.org/'+p.doi}>{p.doi}</a></Fragment>}
+      </li>)}</ul>
+    </Fragment>)}
     <Content/>
   </section>
   <section id="contact">

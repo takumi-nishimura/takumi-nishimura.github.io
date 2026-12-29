@@ -6,8 +6,10 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "test": "node scripts/check.mjs",
-    "prerender": "node scripts/prerender.mjs && npm test"
+    "test": "node --test scripts/publications.test.mjs && node scripts/check.mjs",
+    "prerender": "node scripts/prerender.mjs && npm test",
+    "publications:check": "node scripts/publications.mjs",
+    "publications:sync": "node scripts/publications.mjs --write"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.8",
