@@ -33,7 +33,12 @@ try {
           assert(existsSync(file),url);
           if (hash) assert(readFileSync(file,'utf8').includes('id="'+hash.slice(1)+'"'),url);
         }
-        if (path==='/') assert(await page.locator('#publication li').count()>=23);
+        assert.equal(await page.locator('link[rel="icon"][type="image/svg+xml"]').getAttribute('href'), '/favicon.svg');
+        if (path==='/') {
+          const papers = JSON.parse(readFileSync('src/data/papers.json', 'utf8'));
+          assert.equal(await page.locator('#publication h3 + ul li').count(), papers.length);
+          assert.doesNotMatch(await page.locator('#publication').innerText(), /, [1-3][A-Z][0-9]-[A-Z0-9-]+,/);
+        }
         if (width<600) await page.locator('nav button').click();
         const colors = await page.evaluate(() => {
           const style = el => getComputedStyle(el);
