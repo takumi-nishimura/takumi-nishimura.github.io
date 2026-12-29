@@ -28,3 +28,4 @@ dist/
 # Generated legacy post endpoints
 /public/posts/*.md
 /public/posts/index.json
+/src/data/papers.json.tmp
